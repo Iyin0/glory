@@ -31,8 +31,7 @@ The production build exports static files to `out/`.
 This project is configured for Cloudflare Workers Static Assets.
 
 - `pnpm deploy:dry-run` validates the Wrangler config without deploying.
-- Pushes to `main` deploy through `.github/workflows/deploy-worker.yml`.
-- Add `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN` as GitHub repository secrets.
+- For a Cloudflare GitHub-connected build, use `pnpm build` as the build command and `out` as the asset output directory.
 - `gloryokonofua.com` must be an active Cloudflare zone before Wrangler can attach the custom domains.
 
 The Worker is configured for `gloryokonofua.com` and `www.gloryokonofua.com` in `wrangler.jsonc`.
